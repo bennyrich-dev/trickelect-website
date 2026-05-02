@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>TrickElect Enterprise | Professional Electricians in Lagos</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"/>
+  <style>
+    body { font-family: 'Inter', system-ui, sans-serif; }
+    .hero-bg {
+      background-image: linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.85)), url('https://picsum.photos/id/1015/1920/1080');
+      background-size: cover;
+      background-position: center;
+    }
+    .service-card {
+      transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    .service-card:hover {
+      transform: translateY(-12px);
+      box-shadow: 0 20px 25px -5px rgba(249, 115, 22, 0.2), 0 8px 10px -6px rgba(249, 115, 22, 0.2);
+    }
+    .nav-link {
+      position: relative;
+    }
+    .nav-link:after {
+      content: '';
+      position: absolute;
+      width: 0;
+      height: 2px;
+      bottom: -2px;
+      left: 0;
+      background-color: #f97316;
+      transition: all 0.3s ease;
+    }
+    .nav-link:hover:after {
+      width: 100%;
+    }
+  </style>
+</head>
+<body class="bg-zinc-950 text-zinc-100">
+
+  <!-- Navbar -->
+  <nav class="bg-zinc-950 border-b border-zinc-800 sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 bg-orange-500 rounded-xl flex items-center justify-center text-white font-bold text-2xl shadow-lg shadow-orange-500/50">
+          ⚡
+        </div>
+        <div>
+          <span class="text-2xl font-bold tracking-tight">TrickElect</span>
+          <span class="text-xs text-orange-400 block -mt-1">ENTERPRISE</span>
+        </div>
+      </div>
+
+      <div class="hidden md:flex items-center gap-8 text-sm font-medium">
+        <a href="#" class="nav-link text-zinc-300 hover:text-white">Home</a>
+        <a href="#services" class="nav-link text-zinc-300 hover:text-white">Services</a>
+        <a href="#projects" class="nav-link text-zinc-300 hover:text-white">Projects</a>
+        <a href="#about" class="nav-link text-zinc-300 hover:text-white">About</a>
+        <a href="#contact" class="nav-link text-zinc-300 hover:text-white">Contact</a>
+      </div>
+
+      <div class="flex items-center gap-4">
+        <a href="tel:+2347030307511" class="hidden sm:flex items-center gap-2 text-sm font-medium">
+          <i class="fas fa-phone text-orange-500"></i>
+          <span>+234 703 030 7511</span>
+        </a>
+        <a href="#contact" class="bg-orange-500 hover:bg-orange-600 px-6 py-3 rounded-2xl font-semibold transition text-sm">
+          Get a Free Quote
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero-bg h-screen flex items-center relative">
+    <div class="max-w-7xl mx-auto px-6 pt-20">
+      <div class="max-w-2xl">
+        <h1 class="text-6xl md:text-7xl font-bold leading-tight mb-6">
+          Powering Lagos with<br>
+          <span class="text-orange-500">Precision & Safety</span>
+        </h1>
+        <p class="text-xl text-zinc-300 mb-10">
+          Professional electrical services for residential and commercial properties. 
+          Certified. Reliable. Shockingly good results.
+        </p>
+        
+        <div class="flex flex-wrap gap-4">
+          <a href="#contact" class="bg-orange-500 hover:bg-orange-600 px-8 py-4 rounded-2xl font-semibold text-lg transition flex items-center gap-3">
+            Get a Free Quote <i class="fas fa-arrow-right"></i>
+          </a>
+          <a href="https://wa.me/2347030307511" target="_blank" class="bg-green-600 hover:bg-green-700 px-8 py-4 rounded-2xl font-semibold text-lg transition flex items-center gap-3">
+            <i class="fab fa-whatsapp text-2xl"></i> Chat on WhatsApp
+          </a>
+        </div>
+
+        <div class="mt-12 flex items-center gap-8 text-sm">
+          <div class="flex items-center gap-2"><i class="fas fa-check text-orange-500"></i><span>NEMSA Certified</span></div>
+          <div class="flex items-center gap-2"><i class="fas fa-check text-orange-500"></i><span>Fast Response</span></div>
+          <div class="flex items-center gap-2"><i class="fas fa-check text-orange-500"></i><span>100% Satisfaction</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 flex flex-col items-center">
+      <p class="text-xs tracking-widest mb-2">SCROLL TO EXPLORE</p>
+      <div class="w-px h-12 bg-gradient-to-b from-transparent via-orange-500 to-transparent"></div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="py-24 bg-zinc-900">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center mb-16">
+        <h2 class="text-4xl font-bold mb-4">Our Professional Services</h2>
+        <p class="text-zinc-400 max-w-lg mx-auto">From concept to completion, we deliver safe, efficient, and aesthetically pleasing electrical solutions.</p>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div class="service-card bg-zinc-800 border border-zinc-700 rounded-3xl p-8 group">
+          <div class="text-orange-500 text-5xl mb-6"><i class="fas fa-lightbulb"></i></div>
+          <h3 class="text-2xl font-semibold mb-3">Lighting Design & Installation</h3>
+          <p class="text-zinc-400">Modern interior and exterior lighting solutions that combine beauty with functionality.</p>
+        </div>
+        <div class="service-card bg-zinc-800 border border-zinc-700 rounded-3xl p-8 group">
+          <div class="text-orange-500 text-5xl mb-6"><i class="fas fa-bolt"></i></div>
+          <h3 class="text-2xl font-semibold mb-3">Power Distribution</h3>
+          <p class="text-zinc-400">Reliable power systems for residential and commercial properties.</p>
+        </div>
+        <div class="service-card bg-zinc-800 border border-zinc-700 rounded-3xl p-8 group">
+          <div class="text-orange-500 text-5xl mb-6"><i class="fas fa-toolbox"></i></div>
+          <h3 class="text-2xl font-semibold mb-3">Fuse Box & Panel Upgrades</h3>
+          <p class="text-zinc-400">Modernize your electrical panel for safety and capacity.</p>
+        </div>
+        <div class="service-card bg-zinc-800 border border-zinc-700 rounded-3xl p-8 group">
+          <div class="text-orange-500 text-5xl mb-6"><i class="fas fa-plug"></i></div>
+          <h3 class="text-2xl font-semibold mb-3">Wiring & Rewiring</h3>
+          <p class="text-zinc-400">Professional wiring services using premium materials and best practices.</p>
+        </div>
+        <div class="service-card bg-zinc-800 border border-zinc-700 rounded-3xl p-8 group">
+          <div class="text-orange-500 text-5xl mb-6"><i class="fas fa-server"></i></div>
+          <h3 class="text-2xl font-semibold mb-3">Circuit Panel Installation</h3>
+          <p class="text-zinc-400">Safe and efficient electrical panel installations and upgrades.</p>
+        </div>
+        <div class="service-card bg-zinc-800 border border-zinc-700 rounded-3xl p-8 group">
+          <div class="text-orange-500 text-5xl mb-6"><i class="fas fa-snowflake"></i></div>
+          <h3 class="text-2xl font-semibold mb-3">AC Electrical Installation</h3>
+          <p class="text-zinc-400">Specialized wiring and installation for air conditioners and cooling systems.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+    <!-- Projects / High-End Installations -->
+  <section id="projects" class="py-24">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center mb-16">
+        <h2 class="text-4xl font-bold mb-4">Our High-End Installations</h2>
+        <p class="text-zinc-400">Precision and aesthetics in every project</p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="group overflow-hidden rounded-3xl">
+          <img src="https://picsum.photos/id/1015/600/400" alt="Luxury Lighting" 
+               class="w-full h-80 object-cover transition group-hover:scale-105"/>
+          <div class="bg-zinc-800 p-6">
+            <h3 class="font-semibold">Luxury Villa Lighting - Lekki</h3>
+            <p class="text-sm text-orange-400">Complete smart lighting system</p>
+          </div>
+        </div>
+        
+        <div class="group overflow-hidden rounded-3xl">
+          <img src="https://picsum.photos/id/201/600/400" alt="Office Power" 
+               class="w-full h-80 object-cover transition group-hover:scale-105"/>
+          <div class="bg-zinc-800 p-6">
+            <h3 class="font-semibold">Corporate Office Rewiring - Victoria Island</h3>
+            <p class="text-sm text-orange-400">Full electrical upgrade</p>
+          </div>
+        </div>
+        
+        <div class="group overflow-hidden rounded-3xl">
+          <img src="https://picsum.photos/id/870/600/400" alt="AC Installation" 
+               class="w-full h-80 object-cover transition group-hover:scale-105"/>
+          <div class="bg-zinc-800 p-6">
+            <h3 class="font-semibold">Smart Home Electrical - Ikoyi</h3>
+            <p class="text-sm text-orange-400">Integrated power & cooling systems</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="py-24 bg-zinc-900">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid md:grid-cols-2 gap-16 items-center">
+        <div>
+          <h2 class="text-4xl font-bold mb-8">About TrickElect Enterprise</h2>
+          <p class="text-zinc-300 text-lg leading-relaxed mb-6">
+            We are a specialist electrical firm based in Lagos, focused on technical precision and modern aesthetics.
+          </p>
+          <p class="text-zinc-400 leading-relaxed">
+            With years of experience serving residential and commercial clients across Lagos, we combine cutting-edge practices with safety-first principles to deliver exceptional electrical solutions.
+          </p>
+          <div class="mt-10 flex gap-6">
+            <div><div class="text-3xl font-bold text-orange-500">50+</div><div class="text-sm text-zinc-400">Projects Completed</div></div>
+            <div><div class="text-3xl font-bold text-orange-500">100%</div><div class="text-sm text-zinc-400">Client Satisfaction</div></div>
+          </div>
+        </div>
+        <div class="bg-zinc-800 p-10 rounded-3xl">
+          <div class="bg-orange-500 text-white text-center py-12 rounded-2xl">
+            <div class="text-6xl font-bold mb-2">TrickElect</div>
+            <p class="text-xl font-medium">ELECTRIFYING EXCELLENCE</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-24">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="bg-zinc-900 rounded-3xl p-12 md:p-16">
+        <div class="grid md:grid-cols-2 gap-16">
+          <div>
+            <h2 class="text-4xl font-bold mb-6">Get In Touch</h2>
+            <p class="text-zinc-400 text-lg mb-8">Ready to power up your space? Let's discuss your project.</p>
+            
+            <div class="space-y-6">
+              <div class="flex items-center gap-4">
+                <i class="fas fa-phone text-orange-500 text-2xl"></i>
+                <div>
+                  <p class="font-medium">Call Us</p>
+                  <a href="tel:+2347030307511" class="text-orange-400">+234 703 030 7511</a>
+                </div>
+              </div>
+              <div class="flex items-center gap-4">
+                <i class="fas fa-phone text-orange-500 text-2xl"></i>
+                <div>
+                  <p class="font-medium">Second Line</p>
+                  <a href="tel:+2349121897152" class="text-orange-400">+234 912 189 7152</a>
+                </div>
+              </div>
+              <div class="flex items-center gap-4">
+                <i class="fab fa-whatsapp text-orange-500 text-3xl"></i>
+                <div>
+                  <p class="font-medium">WhatsApp</p>
+                  <a href="https://wa.me/2347030307511" target="_blank" class="text-orange-400">Chat with us instantly</a>
+                </div>
+              </div>
+              <div class="flex items-center gap-4">
+                <i class="fas fa-map-marker-alt text-orange-500 text-2xl"></i>
+                <div>
+                  <p class="font-medium">Location</p>
+                  <p class="text-zinc-400">Adenike Area, Ogbomoso</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Social Media -->
+            <div class="mt-10">
+              <p class="text-zinc-400 mb-3">Follow Us</p>
+              <div class="flex gap-6 text-2xl">
+                <a href="https://www.instagram.com/trickelect_enterprise" target="_blank" class="hover:text-orange-500"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.tiktok.com/@trickelect.enterprise" target="_blank" class="hover:text-orange-500"><i class="fab fa-tiktok"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Form -->
+          <form id="contactForm" class="space-y-6">
+            <input type="text" id="fullName" placeholder="Full Name" required class="w-full bg-zinc-800 border border-zinc-700 rounded-2xl px-6 py-4 focus:outline-none focus:border-orange-500"/>
+            <input type="tel" id="phone" placeholder="Phone Number" required class="w-full bg-zinc-800 border border-zinc-700 rounded-2xl px-6 py-4 focus:outline-none focus:border-orange-500"/>
+            <select id="service" required class="w-full bg-zinc-800 border border-zinc-700 rounded-2xl px-6 py-4 focus:outline-none focus:border-orange-500">
+              <option value="">Select Service Needed</option>
+              <option value="Lighting Installation">Lighting Installation</option>
+              <option value="Full House Wiring">Full House Wiring</option>
+              <option value="Panel Upgrade">Panel Upgrade</option>
+              <option value="AC Installation">AC Installation</option>
+              <option value="Other">Other</option>
+            </select>
+            <textarea id="message" placeholder="Describe your project..." rows="5" required class="w-full bg-zinc-800 border border-zinc-700 rounded-2xl px-6 py-4 focus:outline-none focus:border-orange-500"></textarea>
+
+            <div class="pt-4 grid grid-cols-2 gap-4">
+              <button type="button" onclick="sendToWhatsApp()" 
+                      class="bg-green-600 hover:bg-green-700 py-4 rounded-2xl font-semibold flex items-center justify-center gap-2 transition">
+                <i class="fab fa-whatsapp text-xl"></i> Send via WhatsApp
+              </button>
+              <button type="button" onclick="sendToEmail()" 
+                      class="bg-orange-500 hover:bg-orange-600 py-4 rounded-2xl font-semibold flex items-center justify-center gap-2 transition">
+                <i class="fas fa-envelope text-xl"></i> Send via Email
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-black py-16 border-t border-zinc-800">
+    <div class="max-w-7xl mx-auto px-6 text-center">
+      <div class="flex items-center justify-center gap-3 mb-6">
+        <div class="w-10 h-10 bg-orange-500 rounded-xl flex items-center justify-center text-2xl">⚡</div>
+        <span class="text-2xl font-bold">TrickElect</span>
+      </div>
+      <p class="text-zinc-500">&copy; 2026 TrickElect Enterprise. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp -->
+  <a href="https://wa.me/2347030307511" target="_blank" class="fixed bottom-8 right-8 bg-green-600 hover:bg-green-700 w-16 h-16 rounded-full flex items-center justify-center shadow-2xl shadow-green-600/50 text-3xl z-50 transition">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <script>
+    function sendToWhatsApp() {
+      const name = document.getElementById('fullName').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      const service = document.getElementById('service').value;
+      const message = document.getElementById('message').value.trim();
+
+      if (!name || !phone || !service || !message) {
+        alert("Please fill all fields before sending.");
+        return;
+      }
+
+      const whatsappText = `New Quote Request - TrickElect Enterprise%0A%0A` +
+        `👤 Name: ${name}%0A` +
+        `📞 Phone: ${phone}%0A` +
+        `🔧 Service: ${service}%0A%0A` +
+        `📝 Project Description:%0A${message}%0A%0A` +
+        `✅ Submitted via Website`;
+
+      window.open(`https://wa.me/2347030307511?text=${whatsappText}`, '_blank');
+      alert("Opening WhatsApp with your neatly formatted request...");
+    }
+
+    function sendToEmail() {
+      const name = document.getElementById('fullName').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      const service = document.getElementById('service').value;
+      const message = document.getElementById('message').value.trim();
+
+      if (!name || !phone || !service || !message) {
+        alert("Please fill all fields before sending.");
+        return;
+      }
+
+      const subject = `New Quote Request from ${name} - TrickElect Enterprise`;
+      const body = `New Quote Request from TrickElect Website\n\n` +
+        `Name: ${name}\n` +
+        `Phone: ${phone}\n` +
+        `Service Needed: ${service}\n\n` +
+        `Project Description:\n${message}\n\n` +
+        `Submitted via Website\n\n` +
+        `Best regards,\nTrickElect Enterprise`;
+
+      const mailtoLink = `mailto:akinpadeisrael@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      window.location.href = mailtoLink;
+      alert("Opening your email client with the pre-filled, well-formatted message to akinpadeisrael@gmail.com...");
+    }
+  </script>
+</body>
+</html>
